@@ -62,7 +62,7 @@
 					{taskVariation.icon}
 				</p>
 			</div>
-			<p>
+			<p class="min-w-0 grow break-all">
 				{name}
 			</p>
 			{#if urgency}
